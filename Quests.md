@@ -46,7 +46,7 @@ These are progressive upgrades to classes which you'll get all throughout the ga
 | Vampire's Darkness | Requires Vampire's Gaze<br/>Random drop from enemies above tier 30 | +30% Constitution. Enchantments pierce 75% resistances.  |
 
 
-
+## Heroic Rebirth
 | name | where to find it | description |
 | --- | --- | --- |
 | Totem of Rebirth | ??? | ??? |
@@ -54,39 +54,71 @@ These are progressive upgrades to classes which you'll get all throughout the ga
 | Totem of Champion's Rebirth | ??? | ??? |
 | Totem of the Hero | ??? | ??? |
 | Totem of Heroic Rebirth | ??? | ??? |
-| Crafting Hammer | ??? | ??? |
-| Warrior's Plate | ??? | ??? |
-| Secret Codex | ??? | ??? |
-| Fletching Leather | ??? | ??? |
-| Blood Stone | ??? | ??? |
-| Loaded Dice | ??? | ??? |
-| Patron's Mark | ??? | ??? |
-| Righteous Incense | ??? | ??? |
-| Warrior's Armlette | ??? | ??? |
+
+## Crafting
+| name | where to find it | description |
+| --- | --- | --- |
+| Crafting Hammer | Farm monsters until you get enough random drops | Allows crafting |
+
+## Class Upgrades
+| name | where to find it | description |
+| --- | --- | --- |
+| Warrior's Plate | Rare drop, you must be a Fighter or Berserker | ??? |
+| Secret Codex | Rare drop, you must be a Wizard or Warlock | ??? |
+| Fletching Leather | Rare drop, you must be a Ranger | ??? |
+| Blood Stone | Rare drop, you must be a Blood Mage | ??? |
+| Loaded Dice | Rare drop, you must be a Gambler | ??? |
+| Patron's Mark | Rare drop, you must be a Battle Mage | ??? |
+| Righteous Incense | Rare drop, you must be a Paladin | ??? |
+| Warrior's Armlette | Requires Warrior's Plate and Hero's Bracelet, kill a Burnt Harlequin to combine them  | Upgrades Berserker and Fighter classes |
 | Tome of Knowledge | ??? | ??? |
 | Quiver of Speed | ??? | ??? |
 | Vampire Ring | ??? | ??? |
 | Gambling Kit | ??? | ??? |
 | Patron's Wisdom | ??? | ??? |
 | Liturgical Censer | ??? | ??? |
-| Magic Bubble | ??? | ??? |
-| Aqua Lungs | ??? | ??? |
-| Alvarado's Cloak | ??? | ??? |
-| Mound of Flesh | ??? | ??? |
-| Chimera Hook | ??? | ??? |
-| Lamp Oil | ??? | ??? |
-| Bird Figurine | ??? | ??? |
-| Precious Flaying Knife | ??? | ??? |
-| Naga Scale | ??? | ??? |
-| Broken Scepter | ??? | ??? |
-| Scepter of Travel | ??? | ??? |
+
+## Aqua Lungs
+| name | where to find it | description |
+| --- | --- | --- |
+| Magic Bubble | Random drop | ??? |
+| Aqua Lungs | Requires Magic Bubble and any class upgrade | Automatically combines when requirements are met. Allows you to travel on water. |
+
+## Side Quests
+| name | where to find it | description |
+| --- | --- | --- |
+| Alvarado's Cloak | After completing the Fisherman's quest and meeting Droop, kill Hobgoblins and follow the prompts. | 2x dodge, 2x accuracy |
+| Mound of Flesh | Random drop from flesh golems | Part of Naga Scale questline |
+| Chimera Hook | Bring Mound of Flesh to The Hellhound's Fur (25, 58). Trimarim will trade you the Mound of Flesh for the Chimera Hook. | Part of Naga Scale questline |
+| Lamp Oil | Random drop from enemies between tier 12 and 16 | Part of Naga Scale questline |
+| Bird Figurine | ??? | Part of Naga Scale questline |
+| Precious Flaying Knife | ??? | Part of Naga Scale questline |
+| Naga Scale | Bring the Precious Flaying Knife to the Drowned Fish (87, 59) and kill Sentinel Naga's until it drops | Passive Counter Spell and Bonus Weapon Tier |
+
+## Mysterious Automation
+Settings and auto-battle improvements
+| name | where to find it | description |
+| --- | --- | --- |
 | Inconclusive Clockwork | ??? | ??? |
 | Unimaginable Gearbox | ??? | ??? |
+
+
+## Tavern Trophies
+These are very hard. Go to each tavern and kill the strongest enemy there until they drop.
+| name | where to find it | description |
+| --- | --- | --- |
+| Engraved Lich Rib | The Hellhound's Fur (25, 58) | 2x all stats, +1 weapon tier |
+| Hidden Stump Trophy | The Hidden Stump Inn (42, 32) | 2x all stats, 2x dodge |
+| Interesting Mechanical Trophy | Steamgear Tap House (95, 44) | 2x all stats, improved auto-battler |
+| Kraken Shell Medallion | The Drowning Fish (87, 59) | 2x all stats, +1 armor tier |
+
+## Unused
+These are planned quest items that are not acquirable at the time of writing this.
+| name | where to find it | description |
+| --- | --- | --- |
+| Broken Scepter | ??? | ??? |
+| Scepter of Travel | ??? | ??? |
 | Otherworldly Gearbox | ??? | ??? |
-| Engraved Lich Rib | ??? | ??? |
-| Hidden Stump Trophy | ??? | ??? |
-| Interesting Mechanical Trophy | ??? | ??? |
-| Kraken Shell Medallion | ??? | ??? |
-| Essence of Ash | ??? | ??? |
-| Essence of Thorns | ??? | ??? |
-| Essence of Darkness | ??? | ??? |
+| Essence of Ash | Drops off Burnt Harlequin | ??? |
+| Essence of Thorns | Drops off Thornbrute | ??? |
+| Essence of Darkness | Drops off Unholy Paladin | ??? |

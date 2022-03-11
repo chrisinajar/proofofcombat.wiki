@@ -16,7 +16,7 @@ Taverns are special locations where the enemy monsters are stronger, however the
 
 | Name | Location | Description |
 | --- | --- | --- |
-| The Hellhound's Fur | 25, 58 | Random tier 0 enchantments, 1.5x increased drop rate. |
+| The Hellhound's Fur | 25, 58 | Random tier 0 enchantments, 1.5x increased drop rate.<br/><br/>This is also the location of Trimarim's Enchantment Shop, where you can combine lower level enchantments using dust into higher level ones. |
 | The Hidden Stump Inn | 42, 32 | +1 monster tier, +50% bonus gold |
 | Steamgear Tap House | 95, 44 | +1 monster tier, +20% bonus experience |
 | The Drowning Fish | 87, 59 | Random tier 1 enchantments, 2x increased drop rates, requires Aqua Lungs to reach |

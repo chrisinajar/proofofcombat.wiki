@@ -49,11 +49,11 @@ These are progressive upgrades to classes which you'll get all throughout the ga
 ## Heroic Rebirth
 | name | where to find it | description |
 | --- | --- | --- |
-| Totem of Rebirth | ??? | ??? |
-| Totem of the Champion | ??? | ??? |
-| Totem of Champion's Rebirth | ??? | ??? |
-| Totem of the Hero | ??? | ??? |
-| Totem of Heroic Rebirth | ??? | ??? |
+| Totem of Rebirth | Reach level 10 for the first time | Find the item in your inventory and use the UI to progress |
+| Totem of the Champion | Rebirth once | Increases level cap and grants auto-battler |
+| Totem of Champion's Rebirth | Reach level 100 for the first time | Find the item in your inventory and use the UI to progress |
+| Totem of the Hero | Rebirth twice | Increased level cap, auto-battler, double leveling rate |
+| Totem of Heroic Rebirth | Reach level 5000 | Find the item in your inventory and use the UI to receive a random piece of Ascended gear with a random enchantment of tier 3 or below |
 
 ## Crafting
 | name | where to find it | description |
@@ -63,20 +63,20 @@ These are progressive upgrades to classes which you'll get all throughout the ga
 ## Class Upgrades
 | name | where to find it | description |
 | --- | --- | --- |
-| Warrior's Plate | Rare drop, you must be a Fighter or Berserker | ??? |
-| Secret Codex | Rare drop, you must be a Wizard or Warlock | ??? |
-| Fletching Leather | Rare drop, you must be a Ranger | ??? |
-| Blood Stone | Rare drop, you must be a Blood Mage | ??? |
-| Loaded Dice | Rare drop, you must be a Gambler | ??? |
-| Patron's Mark | Rare drop, you must be a Battle Mage | ??? |
-| Righteous Incense | Rare drop, you must be a Paladin | ??? |
-| Warrior's Armlette | Requires Warrior's Plate and Hero's Bracelet, kill a Burnt Harlequin to combine them  | Upgrades Berserker and Fighter classes |
-| Tome of Knowledge | ??? | ??? |
-| Quiver of Speed | ??? | ??? |
-| Vampire Ring | ??? | ??? |
-| Gambling Kit | ??? | ??? |
-| Patron's Wisdom | ??? | ??? |
-| Liturgical Censer | ??? | ??? |
+| Warrior's Plate | Rare drop, you must be a Fighter or Berserker | Combines with Hero's Bracelet to make Warrior's Armlette |
+| Secret Codex | Rare drop, you must be a Wizard or Warlock | Combines with Occult Tome to make Tome of Knowledge |
+| Fletching Leather | Rare drop, you must be a Ranger | Combines with Rod of Speed to make Quiver of Speed |
+| Blood Stone | Rare drop, you must be a Blood Mage | Combines with Fortitude Ring to make Vampire Ring |
+| Loaded Dice | Rare drop, you must be a Gambler | Combines with Lucky Coin to make Gambling Kit |
+| Patron's Mark | Rare drop, you must be a Battle Mage | Combines with Wisdom Statue to make Patron's Wisdom |
+| Righteous Incense | Rare drop, you must be a Paladin | Combines with Worship Disc to make Liturgical Censer |
+| Warrior's Armlette | Requires Warrior's Plate and Hero's Bracelet, kill a Burnt Harlequin to combine them | Upgrades Fighter or Berserker classes |
+| Tome of Knowledge | Requires Secret Codex and Occult Tome, kill a Burnt Harlequin to combine them | Upgrades Wizard or Warlock classes |
+| Quiver of Speed | Requires Fletching Leather and Rod of Speed, kill a Burnt Harlequin to combine them | Upgrades Ranger class |
+| Vampire Ring | Requires Blood Stone and Fortitude Ring, kill a Burnt Harlequin to combine them | Upgrades Blood Mage class |
+| Gambling Kit | Requires Loaded Dice and Lucky Coin, kill a Burnt Harlequin to combine them | Upgrades Gambler class |
+| Patron's Wisdom | Requires Patron's Mark and Wisdom Statue, kill a Burnt Harlequin to combine them | Upgrades Battle Mage class |
+| Liturgical Censer | Requires Righteous Incense and Worship Disc, kill a Burnt Harlequin to combine them | Upgrades Paladin class |
 
 ## Aqua Lungs
 | name | where to find it | description |

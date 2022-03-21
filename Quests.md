@@ -34,7 +34,7 @@ These are progressive upgrades to classes which you'll get all throughout the ga
 | Archer's Balance | Requires Archer's Determination<br/>Random drop from enemies above tier 30 | 50% chance to shoot ranged weapons twice. Ranged weapons pierce 50% armor. +1 ranged weapon tier. |
 | Attacker's Precision | Random drop from enemies above tier 10 | +30% Dexterity. |
 | Attacker's Honor | Requires Attacker's Precision.<br/>Random drop from enemies above tier 20 | +30% Dexterity. Melee weapons pierce 50% armor. |
-| Attacker's War BaRequires Attacker's Honor<br/>nner | Random drop from enemies above tier 30 | +30% Dexterity. Melee weapons pierce 50% armor. +1 melee weapon tier. |
+| Attacker's War Banner Requires Attacker's Honor<br/> | Random drop from enemies above tier 30 | +30% Dexterity. Melee weapons pierce 50% armor. +1 melee weapon tier. |
 | Caster's Book | Random drop from enemies above tier 10 | +30% Wisdom. |
 | Caster's Wisdom | Requires Caster's Book.<br/>Random drop from enemies above tier 20 | +30% Wisdom. Spell focuses pierce 50% armor. |
 | Caster's Destiny | Requires Caster's Wisdom<br/>Random drop from enemies above tier 30 | +30% Wisdom. Spell focuses pierce 50% armor. +1 Spell focus tier. |

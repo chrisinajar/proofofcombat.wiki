@@ -91,8 +91,8 @@ These are progressive upgrades to classes which you'll get all throughout the ga
 | Mound of Flesh | Random drop from flesh golems | Part of Naga Scale questline |
 | Chimera Hook | Bring Mound of Flesh to The Hellhound's Fur (25, 58). Trimarim will trade you the Mound of Flesh for the Chimera Hook. | Part of Naga Scale questline |
 | Lamp Oil | Random drop from enemies between tier 12 and 16 | Part of Naga Scale questline |
-| Bird Figurine | ??? | Part of Naga Scale questline |
-| Precious Flaying Knife | ??? | Part of Naga Scale questline |
+| Bird Figurine | Bring Lamp Oil to Steamgear Tap House (95, 44). A dock fisherman will trade you the Lamp Oil for the Bird Figurine. | Part of Naga Scale questline |
+| Precious Flaying Knife | Bring Bird Figurine and Chimera Hook to Sherlam Landing (90, 87). A collector will trade you the Bird Figurine and Chimera Hook for the Precious Flaying Knife. | Part of Naga Scale questline |
 | Naga Scale | Bring the Precious Flaying Knife to the Drowned Fish (87, 59) and kill Sentinel Naga's until it drops | Passive Counter Spell and Bonus Weapon Tier |
 
 ## Mysterious Automation

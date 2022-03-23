@@ -99,8 +99,8 @@ These are progressive upgrades to classes which you'll get all throughout the ga
 Settings and auto-battle improvements
 | name | where to find it | description |
 | --- | --- | --- |
-| Inconclusive Clockwork | ??? | ??? |
-| Unimaginable Gearbox | ??? | ??? |
+| Inconclusive Clockwork | Random drop from any monster after receiving the Totem of Champion's Rebirth | ??? |
+| Unimaginable Gearbox | Bring Inconclusive Clockwork to Steamgear Tap House (95, 44) | Enables minimum stat distribution control and automatically destroying dropped items for Enchanting Dust in the Settings tab. |
 
 
 ## Tavern Trophies
@@ -119,6 +119,6 @@ These are planned quest items that are not acquirable at the time of writing thi
 | Broken Scepter | ??? | ??? |
 | Scepter of Travel | ??? | ??? |
 | Otherworldly Gearbox | ??? | ??? |
-| Essence of Ash | Drops off Burnt Harlequin | ??? |
-| Essence of Thorns | Drops off Thornbrute | ??? |
-| Essence of Darkness | Drops off Unholy Paladin | ??? |
+| Essence of Ash | Drops off Burnt Harlequin | Combine with an Essence of Thorns and Darkness to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
+| Essence of Thorns | Drops off Thornbrute | Combine with an Essence of Ash and Darkness to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
+| Essence of Darkness | Drops off Unholy Paladin | Combine with an Essence of Ash and Thorns to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |

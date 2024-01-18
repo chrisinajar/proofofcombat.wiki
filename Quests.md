@@ -126,6 +126,12 @@ These are quests that simply combine items you've already obtained. Most of thes
 | Essence of Thorns | Drops off Thornbrute | Combine with an Essence of Ash and Darkness to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
 | Essence of Darkness | Drops off Unholy Paladin | Combine with an Essence of Ash and Thorns to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
 
+## Void World
+The end-game quest line, requires all other quests be completed first.
+| name | where to find it | description |
+| --- | --- | --- |
+| Cracked Orb of Forbidden Power | Anywhere | Automatically triggers when you have an Orb of Forbidden Power and a full set of maxed out Transcended gear equipped |
+
 ## Unused
 These are planned quest items that are not acquirable at the time of writing this.
 | name | where to find it | description |

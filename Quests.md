@@ -112,6 +112,20 @@ These are very hard. Go to each tavern and kill the strongest enemy there until 
 | Interesting Mechanical Trophy | Steamgear Tap House (95, 44) | 2x all stats, improved auto-battler |
 | Kraken Shell Medallion | The Drowning Fish (87, 59) | 2x all stats, +1 armor tier |
 
+## Quest Item Combining
+These are quests that simply combine items you've already obtained. Most of these items also add buffs or additional benefits once combined.
+| name | where to combine | description |
+| --- | --- | --- |
+| Hero's Guidance | Amixea's Witchforge (112, 20) | Combines Archer's Balance, Attacker's War Banner, Caster's Destiny, Smiter's Light, Vampire's Darkness, and 500 dust |
+| Orb of Forbidden Power | Amixea's Witchforge (112, 20) | Combines Engraved Lich Rib, Hidden Stump Trophy, Interesting Mechanical Trophy, Kraken Shell Medallion, Aqua Lungs, Naga Scale, Alvarado's Cloak, Totem of Heroic Rebirth, and 2000 dust |
+
+## Essence Crafting
+| name | where to find it | description |
+| --- | --- | --- |
+| Essence of Ash | Drops off Burnt Harlequin | Combine with an Essence of Thorns and Darkness to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
+| Essence of Thorns | Drops off Thornbrute | Combine with an Essence of Ash and Darkness to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
+| Essence of Darkness | Drops off Unholy Paladin | Combine with an Essence of Ash and Thorns to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
+
 ## Unused
 These are planned quest items that are not acquirable at the time of writing this.
 | name | where to find it | description |
@@ -119,6 +133,3 @@ These are planned quest items that are not acquirable at the time of writing thi
 | Broken Scepter | ??? | ??? |
 | Scepter of Travel | ??? | ??? |
 | Otherworldly Gearbox | ??? | ??? |
-| Essence of Ash | Drops off Burnt Harlequin | Combine with an Essence of Thorns and Darkness to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
-| Essence of Thorns | Drops off Thornbrute | Combine with an Essence of Ash and Darkness to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
-| Essence of Darkness | Drops off Unholy Paladin | Combine with an Essence of Ash and Thorns to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |

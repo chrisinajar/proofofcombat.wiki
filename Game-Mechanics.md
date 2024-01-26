@@ -11,5 +11,12 @@ For each attack type there are 4 stats: to hit, damage, dodge, and damage resist
 
 Chances to hit are determined by a roll of your accuracy stat against their dodge stat. Damage, however, takes two things into account. Firstly, there's your damage stat against their damage resistance stat, but also your weapon against their armor. If you do not have a strong enough weapon to pierce their armor then you will do very little damage regardless of your damage stat.
 
+# Enchantments
+Enchantments give you bonuses and your enemies negatives in combat.
 
-I should write more here later probably
+* **Counter Spells**: Enchantments can also be canceled out with Counter Spell sources, however some enchantments require more than one counter spell to negate all of their effects. There is a predefined order in which the counters apply which can be found in code [here](https://github.com/chrisinajar/proofofcombat-server/blob/main/combat/enchantment-order.ts#L74). Some enchantment effects cannot be countered, and counter spells cancel each other out first.
+* **Steal**: Enchantments with steal effects boost you by a % and then reduce the enemy values by however much it gave you. This negative is applied after all other bonuses and multipliers are added.
+* **Damage constitution** and **Leach constitution** deals a % of your modified constitution as enchantment damage, and in the case of leach also heals you for that much.
+
+## More soon...
+Please help improve this by filling in things you know!

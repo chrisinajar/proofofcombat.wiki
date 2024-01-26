@@ -59,6 +59,7 @@ These are progressive upgrades to classes which you'll get all throughout the ga
 | name | where to find it | description |
 | --- | --- | --- |
 | Crafting Hammer | Farm monsters until you get enough random drops | Allows crafting |
+| Spectacular Spectacles | Have at least 5k dust and 200 enchanted items in your inventory | Allows filtering and bulk actions in crafting menu |
 
 ## Class Upgrades
 | name | where to find it | description |
@@ -126,11 +127,12 @@ These are quests that simply combine items you've already obtained. Most of thes
 | Essence of Thorns | Drops off Thornbrute | Combine with an Essence of Ash and Darkness to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
 | Essence of Darkness | Drops off Unholy Paladin | Combine with an Essence of Ash and Thorns to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
 
-## Void World
+## Void Travel
 The end-game quest line, requires all other quests be completed first.
 | name | where to find it | description |
 | --- | --- | --- |
 | Cracked Orb of Forbidden Power | Anywhere | Automatically triggers when you have an Orb of Forbidden Power and a full set of maxed out Transcended gear equipped |
+| Void Vessel | Go to Amixea's Hut (112, 20) with a Cracked Orb of Forbidden Power | Amixea offers help to fix your orb |
 
 ## Unused
 These are planned quest items that are not acquirable at the time of writing this.

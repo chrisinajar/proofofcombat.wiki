@@ -1,5 +1,5 @@
 # Combat
-For each attack type there are 4 stats: to hit, damage, dodge, and damage resistance.
+For each attack type there are 4 stats: accuracy, damage, dodge, and damage resistance.
 
 | Attack type | Accuracy| Damage| Dodge| Damage resistance | Valid weapons |
 | --- | --- | --- |--- | --- | --- |

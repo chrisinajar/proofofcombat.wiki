@@ -16,11 +16,11 @@ Taverns are special locations where the enemy monsters are stronger, however the
 
 | Name | Location | Description |
 | --- | --- | --- |
-| The Hellhound's Fur | 25, 58 | Random tier 0 enchantments, 1.5x increased drop rate.<br/><br/>This is also the location of Trimarim's Enchantment Shop, where you can combine lower level enchantments using dust into higher level ones. |
+| The Hellhound's Fur | 25, 58 | Monsters equipped with random tier 0 enchantments, 1.5x increased drop rate.<br/><br/>This is also the location of Trimarim's Enchantment Shop, where you can combine lower level enchantments using dust into higher level ones. |
 | The Hidden Stump Inn | 42, 32 | +1 monster tier, +50% bonus gold |
 | Steamgear Tap House | 95, 44 | +1 monster tier, +20% bonus experience |
-| The Drowning Fish | 87, 59 | Random tier 1 enchantments, 2x increased drop rates, requires Aqua Lungs to reach |
-| Wyverns Holm | 55, 49 | Random tier 2 enchantments, 1.5x better enchantment rates, requires Orb of Forbidden Power |
+| The Drowning Fish | 87, 59 | Monsters equipped with random tier 1 enchantments, 2x increased drop rates, requires Aqua Lungs to reach |
+| Wyverns Holm | 55, 49 | Monsters equipped with random tier 2 enchantments, 1.5x better enchantment rates, requires Orb of Forbidden Power |
 
 ### Hermits
 Hermits are isolated but powerful individuals who will buy and sell various things from you.

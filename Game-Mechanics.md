@@ -27,24 +27,24 @@ _Incomplete data_
 | Adventurer |  |  |  | Low level |
 | JackOfAllTrades | All Attributes |  |  | Special |
 | Gambler | Luck |  |  |  |
-| Fighter | Strength, | Melee + Shield |  |  |
-| Berserker | Strength | Melee + Melee |  |  |
-| Wizard |  | Spell + Spell |  |  |
-| Warlock |  | Spell + Shield |  |  |
+| Fighter | Strength, Dexterity | Melee + Shield | Melee  |  |
+| Berserker | Strength, Dexterity | Melee + Melee | Melee |  |
+| Wizard | Wisdom, Intelligence | Spell + Spell | Cast |  |
+| Warlock | Wisdom, Intelligence | Spell + Shield | Cast |  |
 | BattleMage |  | Spell + Melee |  |  |
-| Paladin | Wisdom, Willpower | Shield + Shield |  |  |
-| Ranger | Dexterity | Ranged |  |  |
-| BloodMage |  |  |  | "Con / Ench Vamp" |
+| Paladin | Wisdom, Willpower | Shield + Shield | Smite  |  |
+| Ranger | Dexterity | Ranged | Ranged |  |
+| BloodMage | Constitution |  | Blood | "Con / Ench Vamp" |
 | Monk | "??? stats" | None |  |  |
 | Daredevil | Luck  |  |  | Upgraded Gambler |
-| Gladiator | Strength, | Melee + Shield |  | Upgraded Fighter |
-| Enraged Berserker | Strength | Melee + Melee |  | Upgraded Berserker |
-| Master Wizard |  | Spell + Spell |  | Upgraded Wizard |
-| Master Warlock |  | Spell + Shield |  | Upgraded Warlock |
+| Gladiator | Strength, Dexterity | Melee + Shield | Melee | Upgraded Fighter |
+| Enraged Berserker | Strength, Dexterity | Melee + Melee | Melee | Upgraded Berserker |
+| Master Wizard | Wisdom, Intelligence | Spell + Spell | Cast | Upgraded Wizard |
+| Master Warlock | Wisdom, Intelligence | Spell + Shield | Cast | Upgraded Warlock |
 | Demon Hunter |  | Spell + Melee |  | Upgraded BattleMage |
-| Zealot | Wisdom, Willpower | Shield + Shield |  | Upgraded Paladin |
-| Archer | Dexterity | Ranged |  | Upgraded Ranger |
-| Vampire | Constitution, |  |  | Upgraded BloodMage |
+| Zealot | Wisdom, Willpower | Shield + Shield | Smite | Upgraded Paladin |
+| Archer | Dexterity | Ranged | Ranged | Upgraded Ranger |
+| Vampire | Constitution |  | Blood | Upgraded BloodMage |
 
 
 ## More soon...

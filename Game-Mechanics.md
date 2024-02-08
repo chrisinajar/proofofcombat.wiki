@@ -18,6 +18,12 @@ Enchantments give you bonuses and your enemies negatives in combat.
 * **Steal**: Enchantments with steal effects boost you by a % and then reduce the enemy values by however much it gave you. This negative is applied after all other bonuses and multipliers are added.
 * **Damage constitution** and **Leach constitution** deals a % of your modified constitution as enchantment damage, and in the case of leach also heals you for that much.
 
+Enchantments are obtained attached to items through drops from battling. A monster of a given tier can drop an item of that tier (subject to modification by special location).
+
+Enchantments can be removed from items via the 'disenchant' option in the crafting menu, provided (and using) an amount of 'dust' equal to the tier of the item. When this is done, both the enchantment (a 'pure' enchantment, unattached to an item) and the item (a 'pure' item, without an attachment) are kept. You can have more than one of a pure enchantment; the quantity is listed in inventory lists as a suffix.
+
+Un-enchanted items can receive an enchantment via the 'enchant' option in the crafting menu. The cost to enchant an item is dust, the quantity being the same as the tier of the item to be enchanted.
+
 # Character Classes
 
 On initial play, you will start out as an adventurer. At a certain point, you may gain a class if its requirements are fulfilled.

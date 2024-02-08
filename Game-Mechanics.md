@@ -18,5 +18,31 @@ Enchantments give you bonuses and your enemies negatives in combat.
 * **Steal**: Enchantments with steal effects boost you by a % and then reduce the enemy values by however much it gave you. This negative is applied after all other bonuses and multipliers are added.
 * **Damage constitution** and **Leach constitution** deals a % of your modified constitution as enchantment damage, and in the case of leach also heals you for that much.
 
+# Character Classes
+| Class Name | Attributes | Req'd Equipment | Note |
+| --- | --- | --- | --- |
+| Adventurer |  |  | Low level |
+| JackOfAllTrades | All Attributes |  | Special |
+| Gambler | Luck |  |  |
+| Fighter | Strength, | Melee + Shield |  |
+| Berserker | Strength | Melee + Melee |  |
+| Wizard |  | Spell + Spell |  |
+| Warlock |  | Spell + Shield |  |
+| BattleMage |  | Spell + Melee |  |
+| Paladin | Wisdom, Willpower | Shield + Shield |  |
+| Ranger | Dexterity | Ranged |  |
+| BloodMage |  |  | "Con / Ench Vamp" |
+| Monk | "??? stats" | None |  |
+| Daredevil | Luck  |  | Upgraded Gambler |
+| Gladiator | Strength, | Melee + Shield | Upgraded Fighter |
+| Enraged Berserker | Strength | Melee + Melee | Upgraded Berserker |
+| Master Wizard |  | Spell + Spell | Upgraded Wizard |
+| Master Warlock |  | Spell + Shield | Upgraded Warlock |
+| Demon Hunter |  | Spell + Melee | Upgraded BattleMage |
+| Zealot | Wisdom, Willpower | Shield + Shield | Upgraded Paladin |
+| Archer | Dexterity | Ranged | Upgraded Ranger |
+| Vampire | Constitution, |  | Upgraded BloodMage |
+
+
 ## More soon...
 Please help improve this by filling in things you know!

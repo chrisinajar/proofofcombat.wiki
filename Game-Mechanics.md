@@ -19,6 +19,9 @@ Enchantments give you bonuses and your enemies negatives in combat.
 * **Damage constitution** and **Leach constitution** deals a % of your modified constitution as enchantment damage, and in the case of leach also heals you for that much.
 
 # Character Classes
+
+_Incomplete data_
+
 | Class Name | Attributes | Req'd Equipment | Note |
 | --- | --- | --- | --- |
 | Adventurer |  |  | Low level |

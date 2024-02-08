@@ -20,7 +20,9 @@ Enchantments give you bonuses and your enemies negatives in combat.
 
 # Character Classes
 
-_Incomplete data_
+On initial play, you will start out as an adventurer. At a certain point, you may gain a class if its requirements are fulfilled.
+
+Characters change into the upgraded versions of a class via an in-game mechanic.
 
 | Class Name | Attributes | Req'd Equipment | Attack Type | Note |
 | --- | --- | --- | --- | --- |

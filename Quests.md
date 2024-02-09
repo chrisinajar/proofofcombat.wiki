@@ -120,18 +120,23 @@ These are quests that simply combine items you've already obtained. Most of thes
 | Hero's Guidance | Amixea's Witchforge (112, 20) | Combines Archer's Balance, Attacker's War Banner, Caster's Destiny, Smiter's Light, Vampire's Darkness, and 500 dust |
 | Orb of Forbidden Power | Amixea's Witchforge (112, 20) | Combines Engraved Lich Rib, Hidden Stump Trophy, Interesting Mechanical Trophy, Kraken Shell Medallion, Aqua Lungs, Naga Scale, Alvarado's Cloak, Totem of Heroic Rebirth, and 2000 dust |
 
-## Essence Crafting
+## Essences
 | name | where to find it | description |
 | --- | --- | --- |
-| Essence of Ash | Drops off Burnt Harlequin | Combine with an Essence of Thorns and Darkness to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
-| Essence of Thorns | Drops off Thornbrute | Combine with an Essence of Ash and Darkness to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
-| Essence of Darkness | Drops off Unholy Paladin | Combine with an Essence of Ash and Thorns to upgrade an unenchanted Ascended gear piece to a Transcended gear piece. |
+| Essence of Ash | Drops off Burnt Harlequin | Used in Transcended gear and Circle of Protection upgrades |
+| Essence of Thorns | Drops off Thornbrute | Used in Transcended gear and Circle of Protection upgrades |
+| Essence of Darkness | Drops off Unholy Paladin | Used in Transcended gear and Circle of Protection upgrades |
+| Essence of the Void | Kill a Void Monster in the Void | Use to repair the cracked orb of forbidden power, more uses later. |
+
+## Essence Crafting
+| name | where to find it | description |
+| Ascended to Transcended upgrade | The Altar of Transcendence (64, 44) | Costs an essence of ash, essence of thorns, essence of darkness, 2000 enchanting dust, and an unenchanted Ascended base item |
 
 ## Void Travel
 The end-game quest line, requires all other quests be completed first.
 | name | where to find it | description |
 | --- | --- | --- |
-| Cracked Orb of Forbidden Power | Anywhere | Automatically triggers when you have an Orb of Forbidden Power and a full set of maxed out Transcended gear equipped |
+| Cracked Orb of Forbidden Power | Anywhere | Automatically triggers when you have an Orb of Forbidden Power and a full set of maxed out Transcended gear equipped. Repair with Amixea using an Essence of the Void |
 | Void Vessel | Go to Amixea's Hut (112, 20) with a Cracked Orb of Forbidden Power | Amixea offers help to fix your orb |
 
 ## Unused

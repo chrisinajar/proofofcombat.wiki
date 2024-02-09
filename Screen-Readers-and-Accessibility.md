@@ -1,12 +1,12 @@
 I try my best to make this game as accessible as possible with a special focus on screen readers. While most of the game is essentially no different for screen readers, there are a few concepts worth explaining and a few tips that can help play the game smoother.
 
+## Action Delay
 A core mechanic to the game is that actions have "delay", and while you are in this delay the user interface is largely disabled to prevent you from doing any actions while in delay. If you do an action while in delay then the action will not process and your delay will be increased even longer. Most delays are just under a second, although healing and teleporting are a fair bit longer. The disabling of the UI can sometimes feel like the page is refreshing, for example if you're leveling up while auto-battling then the disabling buttons can be difficult to navigate.
 
 ## User Interface Structure
 The game tries its best to use numbered headers to designate the structure of the app. At the very top you'll find all of your raw statistics such as level, attributes, gold, experience, current location, and current class. Immediately below that is the main game, which takes place inside of a tab navigation area, the tab selection is designated by the H1 "Navigation". As you progress you will unlock new tabs containing additional UI elements.
 
 Below that tabbed play area is another tab navigation area, this one for chat and notifications. The "All" section contains both chat and your notifications, while the others only contain one or the other.
-
 
 ## Map Layout Description
 The map is a 128 by 96 grid where each tile has a terrain type and some tiles represent special locations (most of which are [listed here](Special-Locations)), the scale of the map is large enough to contain a sea and multiple differing regions. Surrounding the entire map at its edges are vast mountains, there are some smaller lakes around the edges as well but nothing in comparison to the massive sea in the center. The centered body of water has a sporadic coast line with many inlets and peninsula's stretching into it, as well as a selection of ports all around its edges. All of the islands within the sea are "forbidden", most are small except for 1 large centered island with a single massive mountain peak and a city sized pile of bones labeled "Wyvern's Holm".

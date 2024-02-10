@@ -24,20 +24,6 @@ Enchantments can be removed from items via the 'disenchant' option in the crafti
 
 Un-enchanted items can receive an enchantment via the 'enchant' option in the crafting menu. The cost to enchant an item is dust, the quantity being the same as the tier of the item to be enchanted.
 
-# Counterspells
-
-Counter spells work by disabling modifiers.
-
-Everything works by applying "modifiers" to "units". Modifiers can alter any named variable, such as strength or percentEnchantmentDamageReduction, or any other silly arbitrary thing.
-
-All values have a starting "base value", which in most cases is 0 or 1 but for things like attributes it's also your raw stats.
-
-Modifiers then edit those base values through 3 layers:
-First, flat values are added and subtracted, this gives the "bonus value"
-Next, that value is multiplied by any number of things, this gives the "multiplied value". This layer is where nearly all % buffs and debuffs are applied
-Finally, flat values are added and subtracted again giving the "extra bonus" value. This layer is where "steal" is implemented, it pulls the multiplied value and applies it's changes via extra bonus. That makes order not matter, they're always symmetrical and since the steals themselves are multiplicatively stacking the maths ends up working out (distributive property?)
-
-
 # Character Classes
 
 On initial play, you will start out as an adventurer. At a certain point, you may gain a class if its requirements are fulfilled.

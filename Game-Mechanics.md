@@ -42,7 +42,7 @@ Characters change into the upgraded versions of a class via an in-game mechanic.
 | BattleMage |  | Spell + Melee |  |  |
 | Paladin | Wisdom, Willpower | Shield + Shield | Smite  |  |
 | Ranger | Dexterity | Ranged | Ranged |  |
-| BloodMage | Constitution |  | Blood | "Con / Ench Vamp" |
+| BloodMage | Constitution | Shield + Spell | Blood | "Con / Ench Vamp" |
 | Monk | "??? stats" | None |  |  |
 | Daredevil | Luck  |  |  | Upgraded Gambler |
 | Gladiator | Strength, Dexterity | Melee + Shield | Melee | Upgraded Fighter |

@@ -30,29 +30,29 @@ On initial play, you will start out as an adventurer. At a certain point, you ma
 
 Characters change into the upgraded versions of a class via an in-game mechanic.
 
-| Class Name | Attributes | Req'd Equipment | Attack Type | Note |
-| --- | --- | --- | --- | --- |
-| Adventurer |  |  |  | Low level |
-| JackOfAllTrades | All Attributes |  |  | Special |
-| Gambler | Luck |  |  |  |
-| Fighter | Strength, Dexterity | Melee + Shield | Melee  |  |
-| Berserker | Strength, Dexterity | Melee + Melee | Melee |  |
-| Wizard | Wisdom, Intelligence | Spell + Spell | Cast |  |
-| Warlock | Wisdom, Intelligence | Spell + Shield | Cast |  |
-| BattleMage |  | Spell + Melee |  |  |
-| Paladin | Wisdom, Willpower | Shield + Shield | Smite  |  |
-| Ranger | Dexterity | Ranged | Ranged |  |
-| BloodMage | Constitution | Shield + Spell | Blood | "Con / Ench Vamp" |
-| Monk | "??? stats" | None |  |  |
-| Daredevil | Luck  |  |  | Upgraded Gambler |
-| Gladiator | Strength, Dexterity | Melee + Shield | Melee | Upgraded Fighter |
-| Enraged Berserker | Strength, Dexterity | Melee + Melee | Melee | Upgraded Berserker |
-| Master Wizard | Wisdom, Intelligence | Spell + Spell | Cast | Upgraded Wizard |
-| Master Warlock | Wisdom, Intelligence | Spell + Shield | Cast | Upgraded Warlock |
-| Demon Hunter |  | Spell + Melee |  | Upgraded BattleMage |
-| Zealot | Wisdom, Willpower | Shield + Shield | Smite | Upgraded Paladin |
-| Archer | Dexterity | Ranged | Ranged | Upgraded Ranger |
-| Vampire | Constitution |  | Blood | Upgraded BloodMage |
+| Class Name        | Attributes           | Req'd Equipment | Attack Type | Note                | Valid weapons                      | Stats Given                                                                                                                                                                             |
+|-------------------|----------------------|-----------------|-------------|---------------------|------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Adventurer        |                      |                 |             | Low level           | Spell focus                        | Brand new heroes gain bonus experience until they find their niche.                                                                                                                     |
+| JackOfAllTrades   | All Attributes       |                 |             | Special             | Spell focus, melee weapon, shields | You gain +50% in all stats.                                                                                                                                                             |
+| Gambler           | Luck                 |                 |             |                     | Spell focus                        | Gamblers gain an additional level of crit, random amounts of their luck added to accuracy and dodge, +20% to dexterity wisdom and luck and +10% to all other stats                      |
+| Fighter           | Strength, Dexterity  | Melee + Shield  | Melee       |                     | Ranged weapons                     | Fighters gain +50% strength, +30% to dexterity, and +20% to willpower                                                                                                                   |
+| Berserker         | Strength, Dexterity  | Melee + Melee   | Melee       |                     | Melee weapons                      | Berserkers received +100% strength and +30% dexterity                                                                                                                                   |
+| Wizard            | Wisdom, Intelligence | Spell + Spell   | Cast        |                     |                                    | You receive +100% intelligence and +30% wisdom                                                                                                                                          |
+| Warlock           | Wisdom, Intelligence | Spell + Shield  | Cast        |                     |                                    | You receive +50% intelligence, +30% wisdom, and +20% willpower                                                                                                                          |
+| BattleMage        |                      | Spell + Melee   |             |                     |                                    | Battle Mage's can attack with both a spell and a weapon at the same time, additionally they receive +100% strength, +30% dexterity, +100% intelligence, +30% wisdom, and +20% willpower |
+| Paladin           | Wisdom, Willpower    | Shield + Shield | Smite       |                     |                                    | Paladins can use shields as weapons, additionally they receive +30% willpower                                                                                                           |
+| Ranger            | Dexterity            | Ranged          | Ranged      |                     |                                    | Rangers receive double accuracy and +1 weapon level                                                                                                                                     |
+| BloodMage         | Constitution         | Shield + Spell  | Blood       | "Con / Ench Vamp"   |                                    | Blood Mages damage themselves every time they attack but gain +20% Constitution                                                                                                         |
+| Monk              | "??? stats"          | None            |             |                     |                                    |                                                                                                                                                                                         |
+| Daredevil         | Luck                 |                 |             | Upgraded Gambler    |                                    | +10-110% Strength Constitution Intelligence and Willpower, +20-120% Wisdom Dexterity and Luck, 2x accuracy, and +0-3 weapon levels                                                      |
+| Gladiator         | Strength, Dexterity  | Melee + Shield  | Melee       | Upgraded Fighter    |                                    | +200% Strength, +160% Dexterity, +20% Willpower, 2x accuracy, and +1 weapon level                                                                                                       |
+| Enraged Berserker | Strength, Dexterity  | Melee + Melee   | Melee       | Upgraded Berserker  |                                    | +300% Strength, +160% Dexterity, 2x accuracy, and +1 weapon level                                                                                                                       |
+| Master Wizard     | Wisdom, Intelligence | Spell + Spell   | Cast        | Upgraded Wizard     |                                    | +300% Intelligence, +160% Wisdom, 2x accuracy, and +1 weapon level                                                                                                                      |
+| Master Warlock    | Wisdom, Intelligence | Spell + Shield  | Cast        | Upgraded Warlock    |                                    | +200% Intelligence, +160% Wisdom, +20% Willpower, 2x accuracy, and +1 weapon level                                                                                                      |
+| Demon Hunter      |                      | Spell + Melee   |             | Upgraded BattleMage |                                    | +500% Strength and Intelligence, +70% Dexterity and Wisdom, +50% Willpower, 2x accuracy, and +1 weapon level                                                                            |
+| Zealot            | Wisdom, Willpower    | Shield + Shield | Smite       | Upgraded Paladin    |                                    | +70% Willpower, +100% Wisdom, double accurac                                                                                                                                            |
+| Archer            | Dexterity            | Ranged          | Ranged      | Upgraded Ranger     |                                    | +200% Dexterity and +2 weapon levels                                                                                                                                                    |
+| Vampire           | Constitution         |                 | Blood       | Upgraded BloodMage  |                                    | +80% Constitution, +50% Willpower, Halves enemy base damage, and +1 weapon level                                                                                                        |
 
 
 ## More soon...

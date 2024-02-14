@@ -129,6 +129,7 @@ These are quests that simply combine items you've already obtained. Most of thes
 | Essence of the Void | Kill a Void Monster in the Void | Use to repair the cracked orb of forbidden power, more uses later. |
 
 ## Essence Crafting
+Making Transcended Gear
 | name | where to find it | description |
 | --- | --- | --- |
 | Ascended to Transcended upgrade | The Altar of Transcendence (64, 44) | Costs an essence of ash, essence of thorns, essence of darkness, 1000 enchanting dust, and an unenchanted Ascended base item |

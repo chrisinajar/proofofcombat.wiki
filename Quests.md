@@ -130,7 +130,8 @@ These are quests that simply combine items you've already obtained. Most of thes
 
 ## Essence Crafting
 | name | where to find it | description |
-| Ascended to Transcended upgrade | The Altar of Transcendence (64, 44) | Costs an essence of ash, essence of thorns, essence of darkness, 2000 enchanting dust, and an unenchanted Ascended base item |
+| --- | --- | --- |
+| Ascended to Transcended upgrade | The Altar of Transcendence (64, 44) | Costs an essence of ash, essence of thorns, essence of darkness, 1000 enchanting dust, and an unenchanted Ascended base item |
 
 ## Void Travel
 The end-game quest line, requires all other quests be completed first.

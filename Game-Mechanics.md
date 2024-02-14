@@ -67,7 +67,7 @@ Un-enchanted items can receive an enchantment via the 'enchant' option in the cr
 | The Monk              | +40% Wisdom, Dexterity, Willpower                                                               |
 |                       |                                                                                                 |
 | Countering            | Cancels out 1 enemy enchantment                                                                 |
-|                       |                                                                                                 |
+| Tier 4                |                                                                                                 |
 | Putrid Speed          | +200% Dexterity, +50% Willpower/Wisdom, CounterSpell, Minus Armor, Bonus Armor                  |
 | Unallowable Willpower | +200% Willpower, +50% Dexterity/Wisdom, CounterSpell, Minus Armor, Bonus Armor                  |
 | Impermissible Wisdom  | +200% Wisdom, +50% Willpower/Dexterity, CounterSpell, Minus Armor, Bonus Armor                  |

@@ -84,6 +84,7 @@ Un-enchanted items can receive an enchantment via the 'enchant' option in the cr
 # Enchant Recipes
 
 Can go To Hellhounds Fur (25,58) to make enchants using other enchants
+
 A T4 enchant will cost 2,000,000,000 gold and 4,000 dust 
 
 | T4 Enchant Name       | Trimarim's Enchantment Shop (25,58) Recipe                                   |

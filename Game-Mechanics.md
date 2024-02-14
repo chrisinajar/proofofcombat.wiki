@@ -81,6 +81,26 @@ Un-enchanted items can receive an enchantment via the 'enchant' option in the cr
 | Demon Hunting         | +150% Strength/Intelligence, Steal 60% Dexterity/Wisdom, CounterSpell, Minus Armor, Bonus Armor |
 | Overwhelming Power    | +100% All Stats, Leech 20% Constitution, CounterSpell, Minus Armor, Bonus Armor                 |
 
+# Enchant Recipes
+
+Can go To Hellhounds Fur (25,58) to make enchants using other enchants
+A T4 enchant will cost 2,000,000,000 gold and 4,000 dust 
+
+| T4 Enchant Name       | Trimarim's Enchantment Shop (25,58) Recipe                                   |
+|-----------------------|------------------------------------------------------------------------------|
+| Putrid Speed          | 3 Soul Absorption + 1 The Monk + 1 Thieves Hand                              |
+| Unallowable Willpower | 3 Soul Absorption + 1 The Monk + 1 Persuasion                                |
+| Impermissible Wisdom  | 3 Soul Absorption + 1 The Monk + 1 Swindling                                 |
+| Vicious Slaughtering  | 1 Soul Absorption + 3 The Warrior                                            |
+| Godly Magic           | 1 Soul Absorption + 3 The Sorcerer                                           |
+| Bloodletting          | 1 Soul Absorption + 1 Vampirism + 2 The Warrior                              |
+| Bookburning           | 1 Soul Absorption + 1 Vampirism + 2 The Sorcerer                             |
+| Nosferatu's Breath    | 1 Soul Absorption + 3 Vampirism                                              |
+| Flesh Consumption     | 1 Soul Absorption + 2 Vampirism + 1 The Warrior                              |
+| Necrotic Consumption  | 1 Soul Absorption + 2 Vampirism + 1 The Sorcerer                             |
+| Demon Hunting         | 1 Soul Absorption + 1 The Warrior + 2 The Sorcerer (2 Warrior 1 Sorc aswell) |
+| Overwhelming Power    | 1 Soul Absorption + 1 The Warrior + 1 The Sorcerer + 1 Vampirism             |
+
 # Character Classes
 
 On initial play, you will start out as an adventurer. At a certain point, you may gain a class if its requirements are fulfilled.

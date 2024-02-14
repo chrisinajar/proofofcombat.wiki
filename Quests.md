@@ -253,12 +253,12 @@ The only valid reason to pursue this questline is to have your settlement act as
 This Quest is a kill quest for each of the tavern's most challenging monsters.  These monsters hit very hard at first. It Can be completed in any order, but the preferred order is as listed.  The quest items are not guaranteed to drop.
 
 ### Questline
-| Task | Reward |
-| --- | --- |
-| Fight the Demilich at The Hellhounds Fur (25, 58) | Engraved Lich Rib |
-| Fight the Kraken at The Drowning Fish (87, 59) | Kraken Shell Medallion |
-| Fight the Demilich at The Hidden Stump Inn (42, 32) | Hidden Stump Trophy |
-| Fight the Demilich at Steamgear Tap House (95, 44) | Interesting Mechanical Trophy |
+| Task | Reward | Effect |
+| --- | --- | --- |
+| Fight the Demilich at The Hellhounds Fur (25, 58) | Engraved Lich Rib |  2x all stats, +1 weapon tier |
+| Fight the Kraken at The Drowning Fish (87, 59) | Kraken Shell Medallion | 2x all stats, +1 armor tier |
+| Fight the Demilich at The Hidden Stump Inn (42, 32) | Hidden Stump Trophy | 2x all stats, 2x dodge |
+| Fight the Demilich at Steamgear Tap House (95, 44) | Interesting Mechanical Trophy | 2x all stats, improved auto-battler |
 
 
 ***

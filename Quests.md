@@ -260,8 +260,6 @@ This Quest is a kill quest for each of the tavern's most challenging monsters.  
 | Fight the Demilich at The Hidden Stump Inn (42, 32) | Hidden Stump Trophy |
 | Fight the Demilich at Steamgear Tap House (95, 44) | Interesting Mechanical Trophy |
 
-### Notes
-
 
 ***
 

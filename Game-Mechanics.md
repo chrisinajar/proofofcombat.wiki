@@ -24,6 +24,63 @@ Enchantments can be removed from items via the 'disenchant' option in the crafti
 
 Un-enchanted items can receive an enchantment via the 'enchant' option in the crafting menu. The cost to enchant an item is dust, the quantity being the same as the tier of the item to be enchanted.
 
+| Enchant Name          | Stats Given                                                                                     |
+|-----------------------|-------------------------------------------------------------------------------------------------|
+| Giant's Strength      | +30% Strength                                                                                   |
+| Incredible Speed      | +30% Dexterity                                                                                  |
+| Sturdiness            | +30% Constitution                                                                               |
+| Intellect             | +30% Intelligence                                                                               |
+| Incredible Will       | +30% Wisdom                                                                                     |
+| The Bard              | +30% Willpower                                                                                  |
+| The Gambler           | +30% Luck                                                                                       |
+| Physical Superiority  | +20% Strength, Dexterity, Constitution                                                          |
+| Mental Superiority    | +20% Intelligence, Wisdom, Willpower                                                            |
+| Absolute Power        | +20% All Stats                                                                                  |
+| Armor Piercing        | -50% Enemy Armor                                                                                |
+| Deflection            | +100% Armor                                                                                     |
+| Crippling Strength    | -20% Enemy Strength                                                                             |
+| Frost                 | -20% Enemy Dexterity                                                                            |
+| Mortality             | -20% Enemy Constitution                                                                         |
+| Stupification         | -20% Enemy Intelligence                                                                         |
+| The Feeble Minded     | -20% Enemy Wisdom                                                                               |
+| Truth                 | -20% Enemy Willpower                                                                            |
+| Physical Destruction  | -10% Enemy Strength, Dexterity, Constitution                                                    |
+| Mental Destruction    | -10% Enemy Intelligence, Wisdom, Willpower                                                      |
+| Complete Oppression   | -10% All Enemy Stats                                                                            |
+| Healing               | Heal 10% Constitution                                                                           |
+| Harming               | Damage 10% Constitution                                                                         |
+| The Leech             | Leech 10% Constitution                                                                          |
+|                       |                                                                                                 |
+| Stolen Strength       | Steal 30% Strength                                                                              |
+| Thieves Hands         | Steal 30% Dexterity                                                                             |
+| Siphoning             | Steal 30% Constitution                                                                          |
+| Revealed Thoughts     | Steal 30% Intelligence                                                                          |
+| Swindling             | Steal 30% Wisdom                                                                                |
+| Persuasion            | Steal 30% Willpower                                                                             |
+| The Trickster         | Steal 30% Luck                                                                                  |
+|                       |                                                                                                 |
+| Soul Absorption       | Steal 30% All Stats                                                                             |
+| Vampirism             | Leech 20% Constitution, Steal 30% Constitution                                                  |
+|                       |                                                                                                 |
+| The Warrior           | +100% Strength, Steal 40% Dexterity                                                             |
+| The Sorcerer          | +100% Intelligence, Steal 40% Wisdom                                                            |
+| The Monk              | +40% Wisdom, Dexterity, Willpower                                                               |
+|                       |                                                                                                 |
+| Countering            | Cancels out 1 enemy enchantment                                                                 |
+|                       |                                                                                                 |
+| Putrid Speed          | +200% Dexterity, +50% Willpower/Wisdom, CounterSpell, Minus Armor, Bonus Armor                  |
+| Unallowable Willpower | +200% Willpower, +50% Dexterity/Wisdom, CounterSpell, Minus Armor, Bonus Armor                  |
+| Impermissible Wisdom  | +200% Wisdom, +50% Willpower/Dexterity, CounterSpell, Minus Armor, Bonus Armor                  |
+| Vicious Slaughtering  | +250% Strength, Steal 80% Dexterity, CounterSpell, Minus Armor, Bonus Armor                     |
+| Godly Magic           | +250% Intelligence, Steal 80% Wisdom, CounterSpell, Minus Armor, Bonus Armor                    |
+| Bloodletting          | +200% Strength, Steal 50% Dexterity/Constitution, CounterSpell, Minus Armor, Bonus Armor        |
+| Bookburning           | +200% Intelligence, Steal 50% Wisdom/Constitution, CounterSpell, Minus Armor, Bonus Armor       |
+| Nosferatu's Breath    | Leech 50% Constitution, Steal 80% Constitution, CounterSpell, Minus Armor, Bonus Armor          |
+| Flesh Consumption     | +150% Strength, Steal 60% Dexterity/Constitution, CounterSpell, Minus Armor, Bonus Armor        |
+| Necrotic Consumption  | +150% Intelligence, Steal 60% Wisdom/Constitution, CounterSpell, Minus Armor, Bonus Armor       |
+| Demon Hunting         | +150% Strength/Intelligence, Steal 60% Dexterity/Wisdom, CounterSpell, Minus Armor, Bonus Armor |
+| Overwhelming Power    | +100% All Stats, Leech 20% Constitution, CounterSpell, Minus Armor, Bonus Armor                 |
+
 # Character Classes
 
 On initial play, you will start out as an adventurer. At a certain point, you may gain a class if its requirements are fulfilled.

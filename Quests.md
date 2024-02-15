@@ -363,4 +363,4 @@ These are vendors that simply combine items you've already obtained or allow you
 | Gold/Dust Required | Reward |
 | --- | --- |
 | 5000 Dust | Random class upgrade you don't already Have |
-| 10 Billion Gold | Circle of Protection |
+| 50 Billion Gold | Circle of Protection |

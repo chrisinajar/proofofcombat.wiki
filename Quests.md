@@ -164,7 +164,7 @@ This quest is a hide-and-go-seek that triggers immediately after completing the 
 | Kill hobgoblins on tile Droop is located on | Alvarado's Cloak |
 
 ### Notes
-The Maps that you receive are inaccurate.  They will indicate that you are on the map's right row or column (will always say northeast, southeast, southwest, or northwest), and the exact point they direct you to is within three tiles of Droop's actual location.  Yes, that does mean this is mildly aggravating.
+The Maps that you receive are inaccurate.  They will never indicate that you are on the map's right row or column (will always say northeast, southeast, southwest, or northwest no matter what), and the exact point they direct you to is within three tiles of Droop's actual location. In example, if droop is located at 10,10, and you're at 50,10, you can receive a map that says northwest, and staying on the same tile, get another map that says southwest.  Droop can spawn on any land tile in the entire world map, usually very far from the starting point.  Yes, that does mean this quest is mildly aggravating at best.
 
 
 ***

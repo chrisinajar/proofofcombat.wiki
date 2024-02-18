@@ -8,7 +8,7 @@ Below is a list of every quest and quest item in the game, in no particular orde
 
 ## Essences
 
-Essences are primarily used to upgrade gear items at The Altar of Transcendence (64, 44).  Bringing an essence of ash, thorns, darkness, 1000 enchanting dust, and an unenchanted Ascended base item will allow you to Upgrade that item to a transcended item.  You will not be able to use essences until you have movement on forbidden tiles (post orb of forbidden power quest).
+Essences are primarily used to upgrade gear items at The Altar of Transcendence (64, 44).  Bringing an essence of ash, thorns, darkness, 1000 enchanting dust, and an unenchanted Ascended base item will allow you to Upgrade that item to a transcended item.  You will not be able to use essences until you have movement on forbidden tiles (you gain the ability to move onto forbidden tiles once you have acquired the orb of forbidden power, which requires the Naga scale, tavern trophies, aqua lung, and droops quest completed, and are level 5k). It is possible to lock yourself out of the class upgrade questline by collecting an essence of ash from the burned harlequin. If this happens, there is no current way of getting rid of that quest item until it is used.
 
 | Item Name | Boss / Monster Name | Function |
 | --- | --- | --- |

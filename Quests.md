@@ -53,7 +53,11 @@ You will not be able to use essences until you have movement on forbidden tiles 
 | Naga Scale | Naga Scale | Passive Counter Spell and Bonus Weapon Tier |
 | Hero's Guidance | Vendor | +44% All Stats, -75% Enemy Enchantment Resist, -50% Enemy Armor, +1 Weapon Tier, +50% Ranged Second Attack, +Max gold |
 | Orb of Forbidden Power | Vendor | CanTravelOnForbidden, BonusDust, BonusArmorTier, ImprovedAutomation, DoubleDodge x2, BonusWeaponTier x2, AutoBattle, DoubleExperience, CanRebirth, DoubleLeveling, CanTravelOnWater, CounterSpell, DoubleAccuracy, 16x All stats, +44% All Stats, -75% Enemy Enchantment Resist, -50% Enemy Armor, +1 Weapon Tier, +50% Ranged Second Attack, +Max gold x2
-| Circle of protection | Vendor |Passive Counter Spell |
+| Circle of Protection | Vendor |Passive Counter Spell |
+| Circle of Hexing | Vendor | 3 Passive Counter Spell |
+| Ashen Circle of Hexing | Vendor | 3 Passive Counter Spell , +1 Weapon Tier |
+| Shadow Circle of Hexing | Vendor | 6 Passive Counter Spell |
+| Thorny Circle of Hexing | Vendor | 3 Passive Counter Spell , +1 Armor Tier |
 | Crafting Hammer | Crafting | Allows crafting |
 | Spectacular Spectacles | Crafting | Allows filtering and bulk actions in crafting menu |
 

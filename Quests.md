@@ -363,6 +363,7 @@ These are vendors that simply combine items you've already obtained or allow you
 | --- | --- | --- |
 | Archer's Balance, Attacker's War Banner, Caster's Destiny, Smiter's Light, Vampire's Darkness | 500 dust | Hero's Guidance |
 | Engraved Lich Rib, Hidden Stump Trophy, Interesting Mechanical Trophy, Kraken Shell Medallion, Aqua Lungs, Naga Scale, Alvarado's Cloak, Totem of Heroic Rebirth | 2000 dust | Orb of Forbidden Power |
+| Circle Of Protection| 10k dust | Circle of Hexing |
 
 ### Naxxremis's Grotto (66, 23)
 
@@ -370,3 +371,6 @@ These are vendors that simply combine items you've already obtained or allow you
 | --- | --- |
 | 5000 Dust | Random class upgrade you don't already Have |
 | 50 Billion Gold | Circle of Protection |
+| 5k dust + Circle of Hexing + Essence of Darkness | Shadow Circle of Hexing |
+| 5k dust + Circle of Hexing + Essence of Ash | Ashen Circle of Hexing |
+| 5k dust + Circle of Hexing + Essence of Thorns | Thorny Circle of Hexing |
